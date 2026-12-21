@@ -1,0 +1,34 @@
+{
+  "name": "equipment-service-escrow",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "node": "hardhat node --hostname 127.0.0.1",
+    "deploy:local": "hardhat run scripts/deploy.cjs --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.cjs --network sepolia",
+    "demo": "hardhat run scripts/demo.cjs",
+    "gas": "hardhat run scripts/gas.cjs",
+    "dev": "vite",
+    "prebuild": "hardhat compile",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.4.0",
+    "ethers": "6.15.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "2.1.0",
+    "@nomicfoundation/hardhat-ethers": "3.1.0",
+    "@nomicfoundation/hardhat-verify": "2.1.1",
+    "chai": "4.5.0",
+    "dotenv": "16.6.1",
+    "hardhat": "2.26.3",
+    "solc": "0.8.28",
+    "solidity-coverage": "0.8.16",
+    "typescript": "5.9.3",
+    "vite": "6.4.3"
+  }
+}

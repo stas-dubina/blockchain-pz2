@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ескроу ремонту</title>
+  </head>
+  <body>
+    <header>
+      <div><strong>Ескроу ремонту</strong><span>Цифровий паспорт обладнання</span></div>
+      <button id="connect">Підключити MetaMask</button>
+    </header>
+    <main>
+      <p id="connection" class="connection" role="status">Гаманець не підключено.</p>
+      <div class="summary">
+        <div><span>Баланс гаманця</span><strong id="balance">—</strong></div>
+        <div><span>Доступно до виведення</span><strong id="credit">—</strong></div>
+        <div><span>Завершені ремонти</span><strong id="reputation">—</strong></div>
+      </div>
+      <div class="layout">
+        <section>
+          <h1>Нова угода</h1>
+          <form id="create">
+            <label>ID обладнання <input name="passport" value="PUMP-17" required maxlength="80"></label>
+            <label>Адреса виконавця <input name="provider" required pattern="0x[a-fA-F0-9]{40}" placeholder="0x…"></label>
+            <label>Адреса арбітра <input name="arbiter" required pattern="0x[a-fA-F0-9]{40}" placeholder="0x…"></label>
+            <div class="split">
+              <label>Оплата, SVC <input name="amount" type="number" step="any" min="0.000000000000000001" value="25" required></label>
+              <label>Термін доставки, год <input name="hours" type="number" min="1" max="8760" value="48" required></label>
+            </div>
+            <button id="fund" disabled>Погодити токени й створити угоду</button>
+          </form>
+        </section>
+        <section>
+          <h2>Угоди</h2>
+          <ol id="orders"></ol>
+          <div class="actions">
+            <button id="previous" class="secondary" disabled>Назад</button>
+            <button id="next" class="secondary" disabled>Далі</button>
+          </div>
+          <form id="open" class="inline">
+            <label>ID угоди <input name="id" type="number" min="1" required></label>
+            <button id="show" class="secondary" disabled>Відкрити</button>
+          </form>
+        </section>
+      </div>
+      <section id="details" hidden>
+        <h2 id="order-title">Угода</h2>
+        <dl id="order-facts"></dl>
+        <label id="work-label" hidden>Короткий опис виконаного ремонту
+          <input id="work" maxlength="500" placeholder="Наприклад, заміна підшипника">
+        </label>
+        <div id="order-actions" class="actions"></div>
+      </section>
+      <section class="activity">
+        <h2>Транзакції</h2>
+        <p id="transaction" role="status">Очікування дії.</p>
+        <button id="withdraw" class="secondary" disabled>Вивести SVC</button>
+      </section>
+    </main>
+    <script type="module" src="/web/main.ts"></script>
+  </body>
+</html>

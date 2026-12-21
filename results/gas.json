@@ -1,0 +1,58 @@
+{
+  "results": {
+    "final": {
+      "deployment": 1631071,
+      "ERC20.approve": 46383,
+      "fund": 195287,
+      "deliver": 59110,
+      "approve": 58610,
+      "withdraw": 53738,
+      "syncReputation": 62652,
+      "dispute": 33075,
+      "resolve": 56669,
+      "settleExpired": 56494,
+      "pause": 47044,
+      "unpause": 25103
+    },
+    "unpacked": {
+      "deployment": 1634498,
+      "ERC20.approve": 46383,
+      "fund": 217654,
+      "deliver": 58294,
+      "approve": 58608,
+      "withdraw": 53738,
+      "syncReputation": 62767,
+      "dispute": 33079,
+      "resolve": 58684,
+      "settleExpired": 58515,
+      "pause": 47044,
+      "unpause": 25103
+    },
+    "storageAddresses": {
+      "deployment": 1644091,
+      "ERC20.approve": 46371,
+      "fund": 199702,
+      "deliver": 59110,
+      "approve": 58610,
+      "withdraw": 55844,
+      "syncReputation": 64767,
+      "dispute": 33075,
+      "resolve": 56669,
+      "settleExpired": 56494,
+      "pause": 47044,
+      "unpause": 25103
+    }
+  },
+  "deltas": {
+    "packing": {
+      "function": "fund",
+      "before": 217654,
+      "after": 195287
+    },
+    "immutable": {
+      "function": "syncReputation",
+      "before": 64767,
+      "after": 62652
+    }
+  }
+}
