@@ -5,7 +5,9 @@
   "scripts": {
     "compile": "hardhat compile",
     "test": "hardhat test",
+    "attack": "hardhat test test/attack.cjs",
     "coverage": "hardhat coverage",
+    "slither": "hardhat compile && node scripts/slither.cjs",
     "node": "hardhat node --hostname 127.0.0.1",
     "deploy:local": "hardhat run scripts/deploy.cjs --network localhost",
     "deploy:sepolia": "hardhat run scripts/deploy.cjs --network sepolia",
